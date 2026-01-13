@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "driverId": 2,
+    "reason": "TRACK_LIMITS",
+    "seconds": 5,
+    "lap": 7
+  },
+  {
+    "id": 2,
+    "driverId": 4,
+    "reason": "COLLISION",
+    "seconds": 10,
+    "lap": 18
+  },
+  {
+    "id": 3,
+    "driverId": 5,
+    "reason": "SPEEDING_PITLANE",
+    "seconds": 5,
+    "lap": 12
+  },
+  {
+    "id": 4,
+    "driverId": 7,
+    "reason": "UNSAFE_RELEASE",
+    "seconds": 5,
+    "lap": 9
+  },
+  {
+    "id": 5,
+    "driverId": 1,
+    "reason": "TRACK_LIMITS",
+    "seconds": 5,
+    "lap": 5
+  },
+  {
+    "id": 6,
+    "driverId": 9,
+    "reason": "COLLISION",
+    "seconds": 5,
+    "lap": 8
+  },
+  {
+    "id": 7,
+    "driverId": 11,
+    "reason": "TRACK_LIMITS",
+    "seconds": 5,
+    "lap": 10
+  },
+  {
+    "id": 8,
+    "driverId": 14,
+    "reason": "SPEEDING_PITLANE",
+    "seconds": 5,
+    "lap": 7
+  },
+  {
+    "id": 9,
+    "driverId": 3,
+    "reason": "UNSAFE_RELEASE",
+    "seconds": 5,
+    "lap": 14
+  }
+]
