@@ -56,6 +56,10 @@ public class AppService {
                 .limit(5)
                 .collect(Collectors.toList());
     }
+    public Map<EventType, Long> getEventStats(List<Event> events) {
+        return events.stream()
+                .collect(Collectors.groupingBy(Event::getType, Collectors.counting()));
+    }
 
 
 }

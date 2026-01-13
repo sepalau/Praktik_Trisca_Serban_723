@@ -5,7 +5,9 @@ import org.example.service.AppService;
 
 import java.io.IOException;
 import java.util.List;
+import java.util.Map;
 import java.util.Scanner;
+import java.util.stream.Collectors;
 
 public class AppController {
     private final AppService service = new AppService();
@@ -36,6 +38,15 @@ public class AppController {
             // Task 4: Scriere in fisier
             repo.writeDriversToFile("drivers_sorted.txt", sorted);
             System.out.println("\n--- Task 4: Salvat in tributes_sorted.txt ---");
+
+
+//            System.out.println("\n--- Task 5: Calcul Puncte (Preview) ---");
+//            events.stream().limit(5).forEach(e -> {
+//                int computed = service.calculateEventPoints(e);
+//                System.out.println("Event " + e.getId() + " -> rawPoints=" + e.get() + " -> computedPoints=" + computed);
+//            });
+            repo.writeReport("race_report.txt", service.getEventStats(events));
+            System.out.println("\n--- Task 7: Raport generat in race_report.txt ---");
         }
      catch (Exception e) {
         System.out.println("Eroare: " + e.getMessage());
